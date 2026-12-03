@@ -18,7 +18,10 @@ function conectarJD() {
  // Force the Google authorization prompt before installing the timed trigger.
  jdApi_('sheet-ready',{version:JD_CONNECTOR_VERSION});
  ScriptApp.getProjectTriggers().filter(t=>t.getHandlerFunction()==='sincronizarJD').forEach(t=>ScriptApp.deleteTrigger(t));
- ScriptApp.newTrigger('sincronizarJD').timeBased().everyMinutes(1).create();sincronizarJD();
+ // 02/12/2026: dos veces por día (8 y 20 h) y cada vez que se abre la planilla de Zloto. Antes corría cada minuto.
+ [8,20].forEach(hour=>ScriptApp.newTrigger('sincronizarJD').timeBased().everyDays(1).atHour(hour).create());
+ ScriptApp.newTrigger('sincronizarJD').forSpreadsheet(data.config.zloto).onOpen().create();
+ sincronizarJD();
  console.log('Conexión JD instalada. Las filas personales de presupuesto no se modifican.');
 }
 function jdText_(v){const s=String(v==null?'':v);return /^[\s]*[=+\-@]/.test(s)?"'"+s:s;}
@@ -248,3 +251,6 @@ function sincronizarJD(){
   jdApi_('sheet-complete',{version,paymentTotal:jdPaymentTotal_(sheet)});
  }finally{lock.releaseLock();}
 }
+/** Sincronizar ahora desde un enlace: Implementar → Nueva implementación → Aplicación web,
+ * «Ejecutar como: yo» y «Quién tiene acceso: solo yo». Guardá la URL como favorito. */
+function doGet(){sincronizarJD();return HtmlService.createHtmlOutput('<p style="font:16px sans-serif">Planilla de Zloto actualizada. Podés cerrar esta pestaña.</p>');}
