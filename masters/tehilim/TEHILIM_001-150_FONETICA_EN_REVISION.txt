@@ -487,7 +487,7 @@ TEHILIM 31 · לא
 31:15  Vaaní 'aleja vatajti Ad-nai amarti Elohái Ata.
 31:16  Beyadejá 'itotái hatsileni miyad oyevái umerodefái.
 31:17  Haíra faneja 'al 'avdeja hoshi'eni vejasdeja.
-31:18  Ad-nai al evoshá ki keratija yevoshu resha'im yidemu liShol.
+31:18  Ad-nai al evoshá ki keratija yevoshu resha'im yidemú liShol.
 31:19  Tealamná sifté sháker hadoverot 'al tsadik 'atak begaavá vavuz.
 31:20  Ma rav tuveja asher tsafanta lireeja pa'alta lajosim baj négued bené adam.
 31:21  Tastirem beséter paneja merujsé ish titspenem besuká meriv leshonot.
@@ -556,7 +556,7 @@ TEHILIM 34 · לד
 34:20  Rabot ra'ot tsadik umikulam yatsilenu Ad-nai.
 34:21  Shomer kol 'atsmotav ajat mehena lo nishbará.
 34:22  Temotet rashá' ra'á vesoneé tsadik yeshamu.
-34:23  Podé Ad-nai néfesh 'avadav veló yeshemu kol hajosim bo.
+34:23  Podé Ad-nai néfesh 'avadav veló yeshemú kol hajosim bo.
 
 TEHILIM 35 · לה
 35:1  LeDavid rivá Ad-nai et yerivái lejam et lojamái.
@@ -601,7 +601,7 @@ TEHILIM 36 · לו
 36:10  Ki 'imejá mekor jayim beoreja niré or.
 36:11  Meshoj jasdejá leyode'eja vetsidkatejá leyishré lev.
 36:12  Al tevoeni réguel gaavá veyad resha'im al tenideni.
-36:13  Sham nafelú po'alé aven dojú veló yajelu kum.
+36:13  Sham nafelú po'alé aven dojú veló yájelu kum.
 
 TEHILIM 37 · לז
 37:1  LeDavid al titjar bamere'im al tekané be'osé 'avlá.
@@ -632,7 +632,7 @@ TEHILIM 37 · לז
 37:26  Kol hayom jonén umalvé vezar'ó livrajá.
 37:27  Sur merá' va'asé tov ushjón le'olam.
 37:28  Ki Ad-nai ohev mishpat veló ya'azov et jasidav le'olam nishmaru vezera' resha'im nijrat.
-37:29  Tsadikim yireshú árets veyishkenu la'ad 'aleha.
+37:29  Tsadikim yireshú árets veyishkenú la'ad 'aleha.
 37:30  Pi tsadik yehgué jojmá ulshonó tedaber mishpat.
 37:31  Torat elohav belibó lo tim'ad ashurav.
 37:32  Tsofé rashá' latsadik umvakesh lahamitó.
@@ -692,14 +692,14 @@ TEHILIM 40 · מ
 40:3  Vaya'aleni mibor shaón mitit hayavén vayákem 'al sela' raglái konén ashurái.
 40:4  Vayitén befí shir jadash tehilá lElohenu yirú rabim veyirau veyivtejú baAd-nai.
 40:5  Ashré haguéver asher sam Ad-nai mivtajó veló faná el rehavim vesaté jazav.
-40:6  Rabot 'asita Atá Ad-nai Elohái nifleoteja umajshevoteja elenu en 'aroj Eleja aguida vaadabera 'atsemu misaper.
+40:6  Rabot 'asita Atá Ad-nai Elohái nifleoteja umajshevoteja elenu en 'aroj Eleja aguida vaadabera 'atsemú misaper.
 40:7  Zévaj uminjá lo jafatsta oznáyim karita li 'olá vajataá lo shaalta.
 40:8  Az amarti hiné vati bimguilat séfer katuv 'alái.
 40:9  La'asot retsoneja Elohái jafatsti veToratejá betoj me'ái.
 40:10  Bisarti tsédek bekahal rav hiné sefatái lo ejlá Ad-nai Atá yada'ta.
 40:11  Tsidkatejá lo jisiti betoj libí emunatejá utshu'atejá amarti lo jijadti jasdejá vaamitejá lekahal rav.
 40:12  Atá Ad-nai lo tijlá rajameja mimeni jasdejá vaamitejá tamid yitseruni.
-40:13  Ki afefú 'alái ra'ot 'ad en mispar hisiguni 'avonotái veló yajolti lirot 'atsemu misa'arot roshí velibí 'azavani.
+40:13  Ki afefú 'alái ra'ot 'ad en mispar hisiguni 'avonotái veló yajolti lirot 'atsemú misa'arot roshí velibí 'azavani.
 40:14  Retsé Ad-nai lehatsileni Ad-nai le'ezrati jushá.
 40:15  Yevoshu veyajperú yájad mevakshé nafshí lispotáh yisogu ajor veyikalmu jafetsé ra'atí.
 40:16  Yashomu 'al 'ékev boshtam haomerim li héaj héaj.
@@ -726,7 +726,7 @@ TEHILIM 42 · מב
 42:1  Lamenatséaj maskil livné Koraj.
 42:2  Keayal ta'arog 'al afiké máyim ken nafshí ta'arog Eleja Elohim.
 42:3  Tsameá nafshí lElohim leEl jai matái avó veeraé pené Elohim.
-42:4  Hayeta li dim'atí léjem yomam valaila beemor elái kol hayom ayé Eloheja.
+42:4  Hayetá li dim'atí léjem yomam valaila beemor elái kol hayom ayé Eloheja.
 42:5  Ele ezkerá veeshpejá 'alái nafshí ki e'evor basaj edadem 'ad bet Elohim bekol riná vetodá hamón jogueg.
 42:6  Ma tishtojají nafshí vatehemí 'alái hojilí lElohim ki 'od odenu yeshu'ot Panav.
 42:7  Elohái 'alái nafshí tishtojaj 'al ken ezkoreja meérets Yardén vejermonim mehar mits'ar.
@@ -1172,7 +1172,7 @@ TEHILIM 68 · סח
 68:23  Amar Ad-nai miBashán ashiv ashiv mimetsulot yam.
 68:24  Lema'an timjats raglejá bedam leshón kelaveja meoyevim minehu.
 68:25  Raú halijoteja Elohim halijot elí malkí vakódesh.
-68:26  Kidemu sharim ajar noguenim betoj 'alamot tofefot.
+68:26  Kidemú sharim ajar noguenim betoj 'alamot tofefot.
 68:27  Bemakhelot barejú Elohim Ad-nai mimekor Yisrael.
 68:28  Sham binyamín tsa'ir rodem saré Yehudá rigmatam saré zevulún saré Naftalí.
 68:29  Tsivá Eloheja 'uzeja 'uzá Elohim zu pa'alta lanu.
@@ -1181,7 +1181,7 @@ TEHILIM 68 · סח
 68:32  Yeetayu jashmanim miní Mitsráyim Kush tarits yadav lElohim.
 68:33  Mamlejot haárets shiru lElohim zamerú Ad-nai sela.
 68:34  Larojev bishmé shemé kédem hen yitén bekoló kol 'oz.
-68:35  Tenu 'oz lElohim 'al Yisrael gaavató ve'uzó bashejakim.
+68:35  Tenú 'oz lElohim 'al Yisrael gaavató ve'uzó bashejakim.
 68:36  Norá Elohim mimikdasheja El Yisrael Hu notén 'oz veta'atsumot la'am baruj Elohim.
 
 TEHILIM 69 · סט
@@ -1189,7 +1189,7 @@ TEHILIM 69 · סט
 69:2  Hoshi'eni Elohim ki vau máyim 'ad náfesh.
 69:3  Tava'ti bivén metsulá veén mo'omad bati vema'amaké máyim veshibólet shetafatni.
 69:4  Yaga'ti vekorí nijar gueroni kalú 'enái meyajel lElohái.
-69:5  Rabú misa'arot roshí soneái jinam 'atsemu matsmitái oyevái shéker asher lo gazalti az ashiv.
+69:5  Rabú misa'arot roshí soneái jinam 'atsemú matsmitái oyevái shéker asher lo gazalti az ashiv.
 69:6  Elohim Atá yada'ta leivalti veashmotái mimejá lo nijjadu.
 69:7  Al yevoshu vi koveja Ad-nai Ad-nai tsevaot al yikálemu vi mevaksheja Elohé Yisrael.
 69:8  Ki 'aleja nasati jerpá kiseta jelimá fanái.
@@ -1206,7 +1206,7 @@ TEHILIM 69 · סט
 69:19  Korvá el nafshí guealáh lema'an oyevái pedeni.
 69:20  Atá yada'ta jerpatí uvoshti ujlimatí negdejá kol tsorerái.
 69:21  Jerpá shaverá libí vaanushá vaakavé lanud vaayin velamnajamim veló matsati.
-69:22  Vayitenu bevaruti rosh velitsmaí yashkuni jómets.
+69:22  Vayitenú bevaruti rosh velitsmaí yashkuni jómets.
 69:23  Yehí shuljanam lifnehem lefaj velishlomim lemokesh.
 69:24  Tejshajná 'enehem mereot umotnehem tamid ham'ad.
 69:25  Shefoj 'alehem za'meja vajarón apejá yasiguem.
@@ -1221,7 +1221,7 @@ TEHILIM 69 · סט
 69:34  Ki shomea' el evyonim Ad-nai veet asirav lo vazá.
 69:35  Yehaleluhu shamáyim vaárets yamim vejol romés bam.
 69:36  Ki Elohim yoshía' Tsiyón veyivné 'aré Yehudá veyashevú sham vireshuhá.
-69:37  Vezera' 'avadav yinjaluha veohavé shemó yishkenu vah.
+69:37  Vezera' 'avadav yinjaluha veohavé shemó yishkenú vah.
 
 TEHILIM 70 · ע
 70:1  Lamenatséaj leDavid lehazkir.
@@ -1359,7 +1359,7 @@ TEHILIM 76 · עו
 76:9  Mishamáyim hishma'ta din, érets yareá veshakata.
 76:10  Bekum lamishpat Elohim, lehoshía' kol 'anvé érets sela.
 76:11  Ki jamat adam todeka, sheerit jemot tajgor.
-76:12  Nidrú veshalemu laAd-nai elohejem; kol sevivav, yovilu shai lamorá.
+76:12  Nidrú veshalemú laAd-nai elohejem; kol sevivav, yovilu shai lamorá.
 76:13  Yivtsor rúaj neguidim, norá lemaljé árets.
 
 TEHILIM 77 · עז
@@ -1380,7 +1380,7 @@ TEHILIM 77 · עז
 77:15  Atá haEl 'osé fele hoda'ta va'amim 'uzeja.
 77:16  Gaalta bizroa' 'ameja bené Ya'akov veYosef sela.
 77:17  Raúja máyim Elohim raúja máyim yajilu af yirguezú tehomot.
-77:18  Zoremu máyim 'avot kol natnu shejakim af jatsatseja yithalajú.
+77:18  Zoremú máyim 'avot kol natnu shejakim af jatsatseja yithalajú.
 77:19  Kol ra'amjá bagalgal heíru verakim tevel raguezá vatir'ash haárets.
 77:20  Bayam darkeja ushvileja bemáyim rabim ve'ikevoteja lo noda'ú.
 77:21  Najita jatsón 'ameja beyad Moshé veAharón.
@@ -1641,7 +1641,7 @@ TEHILIM 89 · פט
 89:12  Lejá shamáyim af lejá árets tevel umloáh Atá yesadtam.
 89:13  Tsafón veyamín Atá veratam Tavor veJermón beshimjá yeranenú.
 89:14  Lejá zeroa' 'im guevurá ta'oz yadejá tarum yemineja.
-89:15  Tsédek umishpat mejón Kiseja jésed veémet yekademu faneja.
+89:15  Tsédek umishpat mejón Kiseja jésed veémet yekademú faneja.
 89:16  Ashré ha'am yode'é teru'á Ad-nai beor Paneja yehalejún.
 89:17  Beshimjá yeguilún kol hayom uvtsidkatejá yarumu.
 89:18  Ki tiféret 'uzamó Ata uvirtsoneja tarum karnenu.
@@ -1826,11 +1826,11 @@ TEHILIM 99 · צט
 99:2  Ad-nai beTsiyón gadol veram Hu 'al kol ha'amim.
 99:3  Yodú Shimjá gadol venorá kadosh hu.
 99:4  Ve'oz mélej mishpat ahev Atá konanta mesharim mishpat utsdaká beYa'akov Atá 'asita.
-99:5  Romemu Ad-nai Elohenu vehishtajavu lahadom raglav kadosh hu.
+99:5  Romemú Ad-nai Elohenu vehishtajavu lahadom raglav kadosh hu.
 99:6  Moshé veAharón bejohanav ushmuel bekoreé Shemó koriym el Ad-nai veHú ya'anem.
 99:7  Be'amud 'anán yedaber alehem shamerú 'edotav vejok natán lamó.
 99:8  Ad-nai Elohenu Atá 'anitam El nosé hayita lahem venokem 'al 'alilotam.
-99:9  Romemu Ad-nai Elohenu vehishtajavu lehar Kodshó ki kadosh Ad-nai Elohenu.
+99:9  Romemú Ad-nai Elohenu vehishtajavu lehar Kodshó ki kadosh Ad-nai Elohenu.
 
 TEHILIM 100 · ק
 100:1  Mizmor letodá hari'u laAd-nai kol haárets.
@@ -1916,7 +1916,7 @@ TEHILIM 104 · קד
 104:9  Guevul samta bal ya'avorún bal yeshuvún lejasot haárets.
 104:10  Hameshaléaj ma'yanim banejalim ben harim yehalejún.
 104:11  Yashkú kol jaitó sadái yishberú feraím tsemaam.
-104:12  'Alehem 'of hashamáyim yishkón mibén 'ofayim yitenu kol.
+104:12  'Alehem 'of hashamáyim yishkón mibén 'ofayim yitenú kol.
 104:13  Mashké harim me'aliyotav miperí ma'aseja tisbá' haárets.
 104:14  Matsmíaj jatsir labehemá ve'ésev la'avodat haadam lehotsí léjem min haárets.
 104:15  Veyayin yesamaj levav enosh lehats-hil panim mishamen veléjem levav enosh yis'ad.
@@ -2178,7 +2178,7 @@ TEHILIM 113 · קיג
 
 TEHILIM 114 · קיד
 114:1  Betset Yisrael miMitsráyim bet Ya'akov me'am lo'ez.
-114:2  Hayeta Yehudá lekodshó Yisrael mamshelotav.
+114:2  Hayetá Yehudá lekodshó Yisrael mamshelotav.
 114:3  Hayam raá vayanós haYardén yisov leajor.
 114:4  Heharim rakedú jeelim gueva'ot kivné tson.
 114:5  Ma lejá hayam ki tanús haYardén tisov leajor.
@@ -2221,7 +2221,7 @@ TEHILIM 116 · קטז
 116:12  Ma ashiv laAd-nai kol tagmulohi 'alái.
 116:13  Kos yeshu'ot esá uvshem Ad-nai ekrá.
 116:14  Nedarái laAd-nai ashalem negdá na lejol 'amó.
-116:15  Yakar be'ené Ad-nai hamaveta lajasidav.
+116:15  Yakar be'ené Ad-nai hamáveta lajasidav.
 116:16  Ana Ad-nai ki aní 'avdeja aní 'avdejá ben amateja pitajta lemoserái.
 116:17  Lejá ezbaj zévaj todá uvshem Ad-nai ekrá.
 116:18  Nedarái laAd-nai ashalem negdá na lejol 'amó.
@@ -2253,8 +2253,8 @@ TEHILIM 118 · קיח
 118:19  Pitjú li sha'aré tsédek avó vam odé Yah.
 118:20  Ze hashá'ar laAd-nai tsadikim yavou vo.
 118:21  Odeja ki 'anitani vatehí li lishu'á.
-118:22  Even maasú habonim hayeta lerosh piná.
-118:23  Meet Ad-nai hayeta zot hi niflat be'enenu.
+118:22  Even maasú habonim hayetá lerosh piná.
+118:23  Meet Ad-nai háyeta zot hi niflat be'enenu.
 118:24  Ze hayom 'asá Ad-nai naguila venismejá vo.
 118:25  Aná Ad-nai hoshi'a na aná Ad-nai hatslija na.
 118:26  Baruj habá beshem Ad-nai berajnujem mibet Ad-nai.
@@ -2318,7 +2318,7 @@ TEHILIM 119 · קיט
 119:53  Zal'afá ajazatni meresha'im 'ozevé Torateja.
 119:54  Zemirot hayú li jukeja bevet megurái.
 119:55  Zajarti valaila Shimjá Ad-nai vaeshmerá Torateja.
-119:56  Zot hayeta li ki fikudeja natsarti.
+119:56  Zot hayetá li ki fikudeja natsarti.
 119:57  Jelkí Ad-nai amarti lishmor devareja.
 119:58  Jiliti faneja vejol lev joneni keimrateja.
 119:59  Jishavti derajái vaashiva raglái el 'edoteja.
@@ -2410,7 +2410,7 @@ TEHILIM 119 · קיט
 119:145  Karati vejol lev 'aneni Ad-nai jukeja etsorá.
 119:146  Keratija hoshi'eni veeshmerá 'edoteja.
 119:147  Kidamti vanéshef vaashave'a lidvarejá yijalti.
-119:148  Kidemu 'enái ashmurot lasíaj beimrateja.
+119:148  Kidemú 'enái ashmurot lasíaj beimrateja.
 119:149  Kolí shim'á jejasdeja Ad-nai kemishpateja jayeni.
 119:150  Karevú rodefé zimá miToratejá rajakú.
 119:151  Karov Atá Ad-nai vejol mitsvoteja émet.
@@ -2518,7 +2518,7 @@ TEHILIM 128 · קכח
 
 TEHILIM 129 · קכט
 129:1  Shir hama'alot rabat tseraruni mine'urái yomar na Yisrael.
-129:2  Rabat tseraruni mine'urái gam lo yajelu li.
+129:2  Rabat tseraruni mine'urái gam lo yájelu li.
 129:3  'Al gabí jareshú joreshim heeriju lema'anitam.
 129:4  Ad-nai tsadik kitsets 'avot resha'im.
 129:5  Yevoshú veyisogu ajor kol soneé Tsiyón.
@@ -2660,7 +2660,7 @@ TEHILIM 139 · קלט
 139:14  Odeja 'al ki noraot nifleti niflaím ma'aseja venafshí yodá'at meod.
 139:15  Lo nijjad 'otsmí mimeka asher 'useti vaséter rukamti betajtiyot árets.
 139:16  Golmí raú 'eneja ve'al sifrejá kulam yikatevu yamim yutsaru veló ejad báhem.
-139:17  Velí ma yakerú re'eja El me 'atsemu rashehem.
+139:17  Velí ma yakerú re'eja El me 'atsemú rashehem.
 139:18  Esperem mejol yirbún hekitsoti ve'odí 'imaj.
 139:19  Im tiktol eloha rashá' veanshé damim suru meni.
 139:20  Asher yomeruja limzimá nasú lashav 'areja.
